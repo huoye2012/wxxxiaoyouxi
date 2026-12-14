@@ -1,0 +1,11 @@
+# Local / generated / non-public material
+.studio/
+dist/
+assets/
+node_modules/
+docs/screenshots/
+wx-minigame/js/
+wx-minigame/images/
+wx-minigame/fonts/
+wx-minigame/.studio-wx-manifest.json
+*.zip

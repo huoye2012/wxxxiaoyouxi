@@ -1,0 +1,54 @@
+{
+  "classification": "AI 自动化观察，不计入真人验收",
+  "commit": "1c08014",
+  "sha256": "6457ca82bb7153f03fc3913c83718a18a972b177698f555f2cbc574b74865561",
+  "viewport": "390×780",
+  "botPolicyUsesInstrumentedState": true,
+  "rows": [
+    {
+      "id": "AI01",
+      "policy": "每次等托盘清空再挑可搬色",
+      "seconds": 22.57,
+      "moves": 6,
+      "result": "完成",
+      "note": "无",
+      "errors": []
+    },
+    {
+      "id": "AI02",
+      "policy": "有空位就选额度最大可搬色",
+      "seconds": 4.91,
+      "moves": 6,
+      "result": "完成",
+      "note": "无",
+      "errors": []
+    },
+    {
+      "id": "AI03",
+      "policy": "有空位就选最左可搬色",
+      "seconds": 6.23,
+      "moves": 6,
+      "result": "完成",
+      "note": "无",
+      "errors": []
+    },
+    {
+      "id": "AI04",
+      "policy": "按从左到右选首排",
+      "seconds": 5.6,
+      "moves": 6,
+      "result": "完成",
+      "note": "无",
+      "errors": []
+    },
+    {
+      "id": "AI05",
+      "policy": "优先选额度最小可搬色",
+      "seconds": 9.22,
+      "moves": 6,
+      "result": "完成",
+      "note": "无",
+      "errors": []
+    }
+  ]
+}

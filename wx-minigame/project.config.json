@@ -1,0 +1,33 @@
+﻿{
+  "description": "图画消消大战微信小游戏",
+  "setting": {
+    "urlCheck": true,
+    "es6": false,
+    "enhance": false,
+    "minified": false,
+    "uglifyFileName": false,
+    "enhanceWithBabel": false
+  },
+  "compileType": "game",
+  "libVersion": "3.5.8",
+  "appid": "touristappid",
+  "projectname": "图画消消大战",
+  "condition": {},
+  "packOptions": {
+    "ignore": [
+      {
+        "type": "file",
+        "value": ".studio-wx-manifest.json"
+      },
+      {
+        "type": "file",
+        "value": "WECHAT_SUBMISSION_DRAFT.md"
+      },
+      {
+        "type": "glob",
+        "value": "**/*.md"
+      }
+    ]
+  }
+}
+
